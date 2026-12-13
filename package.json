@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-limits-and-fits",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
